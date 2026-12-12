@@ -1,0 +1,3 @@
+# Track only the top-level notebooks: ignore every sub-folder
+# (.venv, .ipynb_checkpoints, iris_model, logs, serving, and any new ones)
+*/
